@@ -12,7 +12,7 @@
 
 ## Theme App Extension
 
-- ### Theme editor and storefront working with app proxies.
+- ### Theme editor and storefront working with app proxies
 
 ## Function for Discount
 
