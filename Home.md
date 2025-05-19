@@ -9,5 +9,8 @@
 
 - 5 order created for 2 stocks with 3 overselling = -3 stocks. 
 
+## After Overselling protection supported = with payment session confirmation
+[Demo](https://github.com/user-attachments/assets/3a2cd28c-0814-42f3-8fb6-7d18a7e26801)
 
+- 2 order created for 2 stocks with 0 overselling = 0 stocks. 
 
